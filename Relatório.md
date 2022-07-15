@@ -78,8 +78,9 @@ Como não há um dado objetivo acerca da vitória de um time, surgiu a motivaç�
 
 ***Tabela 3: Vantagem no dado por vitória***
 
-| Gold | 97.7% |
+| Dado | Porcentagem |
 | --- | --- |
+| Gold | 97.7% |
 | Kills | 93.3% |
 | CS | 45.5% |
 | Tower | 96.6% |
