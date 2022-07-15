@@ -4,15 +4,15 @@ Este documento trata-se da descrição de um projeto que analisa partidas de um 
 
 ### Sobre o jogo
 
-Para começar a selecionar os dados e analisá-los, foi necessário entender o contexto do jogo League of Legends. Isso posto, trata-se um jogo em que todas partidas são jogadas por times - time azul e time vermelho - de 5 jogadores em um mapa que possui estruturas - torres -, monstros neutros - atacam ambos os times - e tropas dos times. A vitória é definida ao time que destruir uma estrutura chamada Nexus cuja localidade encontra-se na base adversária.
+Para começar a selecionar os dados e analisá-los, foi necessário entender o contexto do jogo League of Legends. Isso posto, trata-se um jogo em que todas partidas são jogadas por times — time azul e time vermelho — de 5 jogadores em um mapa que possui estruturas — torres —, monstros neutros — atacam ambos os times — e tropas dos times. A vitória é definida ao time que destruir uma estrutura chamada Nexus cuja localidade encontra-se na base adversária.
 
-A partir disso, os jogadores tentam chegar na base inimiga por meio da destruição das torres. Geralmente, eles precisam obter vantagem de atributos - defesa, ataque, etc - para abater os adversários durante as lutas e, por conseguinte, penetrar na defesa inimiga que se esforça para defender as torres que bloqueiam a chegada do inimigo no Nexus. Nesse contexto, as equipes almejam conseguir ouro para a compra de itens os quais concedem esses atributos.
+A partir disso, os jogadores tentam chegar na base inimiga por meio da destruição das torres. Geralmente, eles precisam obter vantagem de atributos — defesa, ataque, etc — para abater os adversários durante as lutas e, por conseguinte, penetrar na defesa inimiga que se esforça para defender as torres que bloqueiam a chegada do inimigo no Nexus. Nesse contexto, as equipes almejam conseguir ouro para a compra de itens os quais concedem esses atributos.
 
 ***Imagem 1: Mapa do jogo***
 
 ![Map](https://github.com/danielShz/Trabalho-Final-ALA/blob/main/assets/league_of_legends_map.png)
 
-O ouro, por sua vez, é obtido de diversas formas: abates inimigos, abates de tropas inimigas - monstros que atacam apenas o time adversário - e abates de monstros neutros. Além disso, há monstros neutros especiais, como o dragão, que concede acréscimo nos atributos ao time que o abate, e o barão que dá tanto atributos, temporariamente, quanto ouro.
+O ouro, por sua vez, é obtido de diversas formas: abates inimigos, abates de tropas inimigas — monstros que atacam apenas o time adversário — e abates de monstros neutros. Além disso, há monstros neutros especiais, como o dragão, que concede acréscimo nos atributos ao time que o abate, e o barão que dá tanto atributos, temporariamente, quanto ouro.
 
 ### Sobre o campeonato
 
@@ -57,7 +57,7 @@ O arquivo de classificação final (Teams.csv) possui o **nome** do time e a **c
 | Flamengo Esports | 9 |
 | INTZ | 10 |
 
-Os outros arquivos possuem a mesma estrutura: o **id do time azul**, referente ao rank do arquivo Teams.csv, a **diferença do dado** entre os times - time azul menos o time vermelho - e o **id do time vermelho**. Supondo que o **time azul** obteve **66.6 mil** de ouro e o **time vermelho** **60 mil** de ouro, teríamos como a **diferença** o valor de **6.6 mil**.
+Os outros arquivos possuem a mesma estrutura: o **id do time azul**, referente ao rank do arquivo Teams.csv, a **diferença do dado** entre os times — time azul menos o time vermelho — e o **id do time vermelho**. Supondo que o **time azul** obteve **66.6 mil** de ouro e o **time vermelho** **60 mil** de ouro, teríamos como a **diferença** o valor de **6.6 mil**.
 
 ***Tabela 2: Gold.csv***
 
@@ -97,9 +97,9 @@ O grafo direcional possui como vértices um valor associado aos times e como are
 
 ![Graph](https://github.com/danielShz/Trabalho-Final-ALA/blob/main/assets/graph.png)
 
-No exemplo acima, temos que o time 4 (T4) possui 7 abates a mais que o time 5 (T5) e o time 1 conseguiu 15 abates a mais que o time 4. A partir disso, é possível inferir que o time 1 teve 22 abates a mais que o time 5 por intermédio da partida que ambos tiveram contra o time 4. Consequentemente, é possível estabelecer uma ordenação entre os times cujo critério é a quantidade de abates no campeonato.
+No exemplo acima, temos que o time 4 **(T4)** possui 7 abates a mais que o time 5 **(T5)** e o time 1 conseguiu 15 abates a mais que o time 4. A partir disso, é possível inferir que o time 1 teve 22 abates a mais que o time 5 por intermédio da partida que ambos tiveram contra o time 4. Consequentemente, é possível estabelecer uma ordenação entre os times cujo critério é a quantidade de abates no campeonato.
 
-Além disso, há a estruturação dessas relações em equações lineares, tal que T4 - T5 = 7, generalizando: **Time Azul** - **Time Vermelho** = **Diferença de abates.** Com essas equações organizadas, é possível resolver um sistema linear, cujo resultado é a ordenação citada anteriormente.
+Além disso, há a estruturação dessas relações em equações lineares, tal que **T4 - T5 = 7**, generalizando: **Time Azul** - **Time Vermelho** = **Diferença de abates.** Com essas equações organizadas, é possível resolver um sistema linear, cujo resultado é a ordenação citada anteriormente.
 
 ### Estrutura do sistema
 
@@ -286,7 +286,7 @@ A seguir vem o resultado dos sistemas lineares, executados rodada a rodada, obse
 
 ## Análise
 
-De início vale ressaltar que o primeiro lugar da fase de grupos foi a equipe da Kabum (id 1) e o último colocado foi a equipe da INTZ (id 10).
+De início vale ressaltar que o primeiro lugar da fase de grupos foi a equipe da Kabum **(id 1)** e o último colocado foi a equipe da INTZ **(id 10)**.
 
 Em geral, todos os critérios analisados revelaram o primeiro e o último colocados da fase de grupos do campeonato. No entanto, os critérios de ouro e de abates acusaram com mais frequência o real primeiro colocado, sinal que a Kabum trabalhou com mais consistência esses critérios. Além disso, todos elegeram a Kabum como primeiro lugar, pela primeira vez, na segunda rodada do campeonato.
 
