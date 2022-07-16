@@ -302,7 +302,7 @@ Para validar as aproximações feitas pelo método de mínimos quadrados, segue 
 <tr><th>Tabela 10: Erro absoluto</th><th>Tabela 11: Erro relativo</th></tr>
 <tr><td>
 
-| Rodada | Id |
+| Rodada | Erro |
 | --- | --- |
 | 1 | 5.756054031998179e-15 |
 | 2 | 10.024 |
@@ -325,7 +325,7 @@ Para validar as aproximações feitas pelo método de mínimos quadrados, segue 
 
 </td><td>
 
-| Rodada | Id |
+| Rodada | Erro |
 | --- | --- |
 | 1 | 1.0000000000000002 |
 | 2 | 0.939 |
@@ -354,7 +354,7 @@ Para validar as aproximações feitas pelo método de mínimos quadrados, segue 
 <tr><th>Tabela 12: Erro absoluto</th><th>Tabela 13: Erro relativo</th></tr>
 <tr><td>
 
-| Rodada | Id |
+| Rodada | Erro |
 | --- | --- |
 | 1 | 5.475099487534308e-15 |
 | 2 | 5.059 |
@@ -377,7 +377,7 @@ Para validar as aproximações feitas pelo método de mínimos quadrados, segue 
 
 </td><td>
 
-| Rodada | Id |
+| Rodada | Erro |
 | --- | --- |
 | 1 | 0.999 |
 | 2 | 0.965 |
@@ -406,7 +406,7 @@ Para validar as aproximações feitas pelo método de mínimos quadrados, segue 
 <tr><th>Tabela 14: Erro absoluto</th><th>Tabela 15: Erro relativo</th></tr>
 <tr><td>
 
-| Rodada | Id |
+| Rodada | Erro |
 | --- | --- |
 | 1 | 2.8435583831733384e-15 |
 | 2 | 12.965 |
@@ -429,7 +429,7 @@ Para validar as aproximações feitas pelo método de mínimos quadrados, segue 
 
 </td><td>
 
-| Rodada | Id |
+| Rodada | Erro |
 | --- | --- |
 | 1 | 0.999 |
 | 2 | 0.914 |
